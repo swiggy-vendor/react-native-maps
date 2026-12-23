@@ -57,7 +57,7 @@ import CacheWMSTiles from './examples/CacheWMSTiles';
 
 const IOS = Platform.OS === 'ios';
 const ANDROID = Platform.OS === 'android';
-
+// my dummy commit
 function makeExampleMapper(useGoogleMaps: boolean) {
   if (useGoogleMaps) {
     return (example: any) => [
